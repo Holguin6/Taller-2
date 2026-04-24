@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact List</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <main class="container">
+    <section class="header">
+      <div class="logo">
+        <div class="icon">📞</div>
+        <div class="icon">@</div>
+        <div class="icon">✉️</div>
+        <div class="hand">☝️</div>
+      </div>
+
+      <h1>Contact List</h1>
+    </section>
+
+    <form id="contactForm" class="form">
+      <input type="text" id="name" placeholder="Input your name" />
+      <input type="text" id="lastname" placeholder="Input your lastname" />
+      <input type="text" id="phone" placeholder="Input your phone" />
+      <input type="text" id="city" placeholder="Input your city" />
+      <input type="text" id="address" placeholder="Input your address" />
+
+      <div class="gender-box">
+        <label>
+          <input type="radio" name="gender" value="female" />
+          Female
+        </label>
+
+        <label>
+          <input type="radio" name="gender" value="male" />
+          Male
+        </label>
+      </div>
+
+      <button type="submit" id="btnSubmit">ADD</button>
+    </form>
+
+    <p id="message" class="message"></p>
+
+    <section id="contactList" class="contact-list"></section>
+  </main>
+
+  <div id="spinner" class="spinner hidden">
+    <div class="loader"></div>
+    <p>Cargando...</p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
